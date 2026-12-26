@@ -19,3 +19,6 @@ A SQL-based relational database project designed to manage a ride-sharing platfo
 
 ## Purpose
 This project showcases practical SQL skills through the design and implementation of a relational database for a ride-sharing application.
+
+## IMPORTANT: 
+main.py is still a work in progress. Thank you!
